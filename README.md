@@ -84,14 +84,12 @@ The Power BI dashboard provides:
 
 1. Clone the repository
 
-</>bash
 git clone https://github.com/your-username/your-repo-name.git
 
 2. Run Python scripts
 
 * Install required libraries:
 
-</>bash
 pip install pandas numpy matplotlib seaborn mysql-connector-python
 
 * Execute the data cleaning and EDA script
